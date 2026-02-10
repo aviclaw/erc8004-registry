@@ -1,0 +1,21 @@
+{
+    "name": "erc8004-registry",
+    "version": "1.0.0",
+    "description": "ERC-8004 Agent Attestation Registry for autonomous AI agents on Base Sepolia",
+    "scripts": {
+        "compile": "hardhat compile",
+        "deploy": "hardhat run scripts/deploy.js --network baseSepolia",
+        "test": "hardhat test",
+        "verify": "hardhat verify"
+    },
+    "keywords": ["solidity", "erc721", "agent", "registry", "base", "sepolia"],
+    "license": "MIT",
+    "devDependencies": {
+        "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+        "hardhat": "^2.19.0",
+        "dotenv": "^16.3.1"
+    },
+    "dependencies": {
+        "@openzeppelin/contracts": "^5.0.1"
+    }
+}
